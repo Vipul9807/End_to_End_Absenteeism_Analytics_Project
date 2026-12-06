@@ -2,7 +2,7 @@
 
 Employee absenteeism prediction system built using Python, Logistic Regression, MySQL, and Tableau for data-driven workforce analytics.
 
-<img width="1909" height="1022" alt="Screenshot 2026-03-01 162909" src="https://github.com/user-attachments/assets/eb37c285-bfa6-44d0-90fb-a0609f88dbc6" />
+<img width="1532" height="1027" alt="Questioning Look in a Bright Workspace" src="https://github.com/user-attachments/assets/9ac167c8-35f8-44f1-8863-bc0a2d7f1646" />
 
 ## Executive Summary
 
